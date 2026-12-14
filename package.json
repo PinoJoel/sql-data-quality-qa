@@ -1,0 +1,14 @@
+{
+  "name": "sql-data-quality-qa",
+  "version": "1.0.0",
+  "description": "Automated Financial SQL Data Quality & Integrity Validation Suite (Oracle/SQL-compatible rules, Playwright Test & GitHub Actions CI/CD)",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "author": "Joel Pino",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
